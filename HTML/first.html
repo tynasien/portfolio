@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+
+<html>
+    <head> 
+        <meta charset="UTF-8">
+        <meta name="author" content="Исабек Тина">
+        <meta name="description" content="Самая первая тестовочная страница с нуля">
+        <meta name="keywords" content="Тест, html">
+
+        <title>Первый тестовочный файл с нуля</title>
+
+        <link rel="stylesheet" href="css/first.css">
+    </head>
+    <body>
+        <!-- Комментарий -->
+        <h1 title="Навел на меня?">Заголовок</h1>
+        <h2>Заголовок</h2>
+        <h3>Заголовок</h3>
+        <h4>Заголовок</h4>
+        <h5>Заголовок</h5>
+<br>
+        <a href="#Якорь">Вниз</a> <!-- Ссылка вниз -->
+<br><hr>
+        <p><b>Тут можно написать очень много чего</b></p>
+        <p><i>Тут можно написать очень много чего</i></p>
+        <p><u>Тут можно написать очень много чего</u></p>
+        <p><s>Тут можно написать очень много чего</s></p>
+        <p><q>Тут можно написать очень много чего</q></p>
+        <p><blockquote>Тут можно написать очень много чего</blockquote></p>
+<br><hr>
+        <p>H<sub>2</sub>O</p>
+        <p>a<sup>2</sup></p>
+<br>
+        <p><mark>Тут можно написать очень много чего</mark></p>
+        <p><small>Тут можно написать очень много чего</small></p>
+        <p><big>Тут можно написать очень много чего</big></p>
+<br>
+        <p><abbr title="Аббревиатура">Тут можно написать очень много чего</abbr></p>
+        <p><acronym title="Акроним">Тут можно написать очень много чего</acronym></p>
+        <p><dfn title="Определение">Тут можно написать очень много чего</dfn></p>
+<br><hr>
+        <pre>
+            Тут можно написать очень много чего
+            Тут можно написать очень много чего
+            Тут можно написать очень много чего
+        </pre>
+<br>
+        <p><code>Тут можно написать очень много чего</code></p>
+        <p><samp>Тут можно написать очень много чего</samp></p>
+        <p><kbd>Тут можно написать очень много чего</kbd></p>
+        <p><var>Тут можно написать очень много чего</var></p>
+<br>
+        <ol start="5" type="A">
+            <li>Пункт 1</li>
+            <li>Пункт 2</li>
+            <li>Пункт 3</li>
+        </ol>
+
+        <ul type="square">
+            <li>Пункт 1</li>
+            <li>Пункт 2</li>
+            <li>Пункт 3</li>
+        </ul>
+<br><hr>
+        <a href="https://www.youtube.com/watch?v=otxwUoo3iA0&list=PLDyJYA6aTY1nlkG0gBj96XDmDSC4Fy1TO&index=8" title="Урок на ссылки">Перейти на сайт</a><br>
+        <a href="https://google.com" target="_blank">Перейти на сайт</a><br>
+
+        <a href="second.html" target="_self">Перейти на вторую страницу</a>
+
+        <a name="Якорь"></a><br>
+
+        <a href="mailto:admin@gmail.com">Написать на почту</a>
+<br><hr>
+        <img src="https://img-cdn.hltv.org/playerbodyshot/XoUqYYj1yA_QxZewFm6Mf3.png?bg=3e4c54&h=800&ixlib=java-2.1.0&rect=121%2C0%2C467%2C467&w=800&s=7eede0c38627d68fac641b164eedaaf2" width="350px" alt="Бексултан">
+<br><hr>
+        <table border="1" weight="500px">
+            <thead>
+            <tr>
+                <th>Имя</th>
+                <th>Фамилия</th>
+            </tr>
+
+            </thead>
+
+            <tbody align="center">
+            <tr>
+                <td>Имя</td>
+                <td>Фамилия</td>
+            </tr>
+
+            <tr>
+                <td>Имя</td>
+                <td>Фамилия</td>
+            </tr>
+
+            <tr>
+                <td>Имя</td>
+                <td>Фамилия</td>
+            </tr>
+            
+            </tbody>
+
+            <tfoot>
+
+            </tfoot>
+        </table>
+
+    <script src="js/first.js"></script>
+<br><hr>
+        <form action="" method="post">
+            <label>Введите имя</label>
+            <input type="text" name="name" placeholder="Имя"><br>
+
+            <label for="surname">Введите фамилию</label>
+            <input type="text" name="surname" placeholder="Фамилия" value="Фамилия" maxlength="5" ><br>
+            <input type="date"><br>
+            <input type="password"><br>
+            <input type="email"><br>
+            <input type="button"><br>
+            <input type="color"><br>
+            <input type="number"><br>
+            <input type="checkbox"><br>
+            <input type="url"><br>
+            <input type="file"><br>
+
+            <input type="radio" name="state">
+            <input type="radio" name="state"><br>
+
+            <input type="submit" value="Отправить">
+            <input type="reset" value="Сбросить">
+        </form>
+
+        <form>
+            <textarea placeholder="Введите текст"></textarea>
+
+            <input type="submit" value="Отправить">
+
+            <button type="reset">Очистить</button>
+        </form>
+        
+        <form>
+            <select>
+                <option disabled selected>---</option>
+                <option>Nemiga</option>
+                <option>Spirit</option>
+                <option>NaVi</option>
+            </select>
+        </form>
+
+        <progress max="100" value="50">
+            50%
+        </progress>
+
+        <details>
+            <summary>Подробнее</summary>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis, quaerat.
+        </details>
+
+    </body>
+</html>

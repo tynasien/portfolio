@@ -1,0 +1,16 @@
+.about-container {
+    display: flex;          /* flex-контейнер */
+    align-items: center;    /* выравнивание по вертикали */
+    gap: 20px;              /* расстояние между фото и текстом */
+    padding: 20px;
+}
+
+.about-image img {
+    width: 500px;
+    height: auto;
+    border-radius: 6px;    /* по желанию */
+}
+
+.about-text {
+    max-width: 600px;
+}
