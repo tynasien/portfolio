@@ -1,0 +1,97 @@
+/* Контейнер всей страницы контактов */
+.contact-container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 40px;
+}
+
+/* Фото слева */
+.contact-container img {
+    width: 400px;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Контейнер справа (форма + текст) */
+.contact-right {
+    max-width: 500px;
+    width: 100%;
+}
+
+/* Форма */
+.contact-right form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;          /* расстояние между строками */
+    width: 100%;         /* форма занимает всю ширину контейнера */
+}
+
+/* Первая строка: имя + фамилия */
+.form-row:first-child {
+    display: flex;
+    gap: 10px;
+    width: 100%;         /* растягиваем на всю ширину формы */
+}
+
+.form-row:first-child input {
+    flex: 1;             /* имя и фамилия делят строку поровну */
+}
+
+/* Остальные строки: email, сообщение, кнопка */
+.form-row:not(:first-child) {
+    width: 100%;         /* растягиваем на всю ширину формы */
+}
+
+/* Общий стиль для input, textarea и кнопки */
+input, textarea {
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.3s;
+    width: 100%;         /* обязательно для одинаковой ширины */
+    box-sizing: border-box; /* учитываем padding и border */
+}
+
+/* Фокус на input и textarea */
+input:focus, textarea:focus {
+    border-color: #ff49cf;
+    box-shadow: 0 0 5px rgba(255,73,207,0.5);
+}
+
+/* Кнопка */
+button {
+    width: 100%;                        /* занимает всю ширину формы */
+    padding: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #fff;
+    background: linear-gradient(90deg, #ff49cf, #ff7ce5);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    text-align: center;
+}
+
+/* Hover эффект для кнопки */
+button:hover {
+    transform: translateY(-2px);       /* лёгкий подъём */
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    background: linear-gradient(90deg, #ca05a0, #ff49cf); /* меняем градиент */
+}
+
+/* Плавное появление */
+.fade-up {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.fade-up.show {
+    opacity: 1;
+    transform: translateY(0);
+}
